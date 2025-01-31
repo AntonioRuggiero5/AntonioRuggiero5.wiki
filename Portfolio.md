@@ -17,13 +17,13 @@ I’m looking to work with a company that values my skills and talents and encou
 
 ## Table of Contents
 
-**[Writing Samples](https://github.com/AntonioRuggiero5/AntonioRuggiero5/wiki/_new#writing-samples)**
+[Writing Samples](https://github.com/AntonioRuggiero5/AntonioRuggiero5/wiki/Portfolio/_edit#writing-samples)
 
-[**Scriptwriting**]
+[Scriptwriting](https://github.com/AntonioRuggiero5/AntonioRuggiero5/wiki/Portfolio/_edit#scriptwriting)
 
-[**LinkedIn Newsletters**]
+[LinkedIn Newsletters](https://github.com/AntonioRuggiero5/AntonioRuggiero5/wiki/Portfolio/_edit#linkedin-newsletter)
 
-[**Competitive Analysis**]
+[Competitive Analysis](...)
 
 ### Writing Samples
 
@@ -63,3 +63,47 @@ I used still-frames from Self Reliance Outfitters’ video and then created a gi
 ### Scriptwriting
 Throughout the scriptwriting process, I made real-time edits while working with the on-camera personalities and fine-tuned the details to ensure the video met our educational marketing goals.
 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=jY0VBX-OmEU?si=SgyUIbCjgYXqRDL4
+" target="_blank"><img width="247" alt="what is sd" src="https://github.com/user-attachments/assets/7388c7df-0c1e-4c42-a6f5-c9c5fc80b8c7" /></a>
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=FuOhspYupvc?si=dKBlsZggebe7FkH4
+" target="_blank"><img width="249" alt="5 ways MH" src="https://github.com/user-attachments/assets/91b70023-6d90-4471-b851-b17a9c9103c5" />
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=bAHpz649XN8?si=rH2VQ9JDPHPpeoPY
+" target="_blank"><img width="244" alt="what is FW" src="https://github.com/user-attachments/assets/d35fd83a-b640-45bf-bee0-71f15081fc3b" />
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=5DUoqYfx7Ns?si=J7AOAGKto40S-7p1
+" target="_blank"><img width="249" alt="ee engage" src="https://github.com/user-attachments/assets/565438d2-1925-430d-8d94-01b248074703" />
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=u9zHfen1Bxw?si=Qx5ovD02EL9klZTN
+" target="_blank"><img width="219" alt="ee retain" src="https://github.com/user-attachments/assets/700c6610-3579-4f44-a1c5-2832fb029821" />
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=jDVSC6rkwgI?si=0RB3UneuMlKN3rJD
+" target="_blank"><img width="241" alt="strat think" src="https://github.com/user-attachments/assets/13b793df-51bf-4e28-bf46-98e911305fb5" />
+
+### LinkedIn Newsletter
+**HR Recharge**
+
+I tackled various technical topics in SmartDollar's monthly newsletter, [HR Recharge](https://www.linkedin.com/newsletters/7090738434239037440/), to inform business and HR leaders about changing technology and workplace expectations. 
+
+Topics included:
+* Artificial Intelligence
+* Employee Engagement
+* Employee Turnover
+* Workplace Communication
+* Employee Well-Being
+* Employee Mental Health
+* Cross-Functional Collaboration
+
+### Competitive Analysis
+**An Analysis of SmartDollar and Its Competitors**
+
+I conducted a competitive analysis for my company that analyzed a series of UX features. I utilized AI (specifically ChatGPT) to give me an honest review of SmartDollar and six competitors. After an the AI-generated comparison, I provided my own analysis of each competitor to highlight specific areas of their website’s design and user experience.
+
+My intention with this analysis was to learn how our competitors are doing things differently and to see if there are trends that we could replicate in UX, design, and copy.
+
+At the end of the competitive analysis, I provide insight into three areas I believe SmartDollar can improve by learning from our competitors.
+
+This competitive analysis is not exhaustive but rather the first step in this endeavor to better understand our competition and how we can improve our business’ website.
+
+[Competitive Analysis](https://www.canva.com/design/DAGMrJyyPA0/tCR-oiagr8j5bcBzdDGN8Q/view?utm_content=DAGMrJyyPA0&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hf69a3a07c1)
